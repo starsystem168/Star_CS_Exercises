@@ -1,3 +1,5 @@
+// Team with Piotr, used his code here
+
 #include <unistd.h>
 
 void printnum(int number)

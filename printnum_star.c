@@ -1,6 +1,6 @@
 #include <unistd.h>
 
-void printnum(int n)
+void printnum_star(int n)
 {
     char c;
 
@@ -12,7 +12,7 @@ void printnum(int n)
 
     if (n >= 10)
     {
-        printnum(n / 10); // recursive, gets called until you reach and isolate the leftmost digit in a number
+        printnum_star(n / 10); // recursive, gets called until you reach and isolate the leftmost digit in a number
     }
 
     c = (n % 10) + '0'; // gets the rightmost digit using modulo, and then prints it!
@@ -21,10 +21,10 @@ void printnum(int n)
 
 int main(void)
 {
-    printnum(-1003);
+    printnum_star(-1003);
     write(1, "\n", 1);
-    printnum(0);
+    printnum_star(0);
     write(1, "\n", 1);
-    printnum(14284913);
+    printnum_star(14284913);
     write(1, "\n", 1);
 }
